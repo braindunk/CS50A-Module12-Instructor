@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>3 Columns with Flex Display</title>
+    <!-- need to have next meta element in our html for responsive @media css to work at all! -->
+    <meta name="viewport" content="width=device-width">
+    <style>
+        #myparent {
+            display: flex;
+            /* to use flex box css we must set props */
+            flex-direction: row;
+            flex-wrap: wrap;
+            width: 90%;
+            /* 800px */
+            margin-left: auto;
+            margin-right: auto;
+            background-color: yellow;
+        }
+
+        #myleft {
+            /* instead of width */
+            flex-basis: 25%;
+            max-width: 25%;
+            padding: 5px;
+            box-sizing: border-box;
+            /* border-box says include
+                   border + padding width
+                   in the overall width % */
+            background-color: pink;
+        }
+
+        #myright {
+            /* instead of width */
+            flex-basis: 15%;
+            max-width: 15%;
+            padding: 5px;
+            box-sizing: border-box;
+            background-color: gray;
+        }
+
+        #mymain {
+            /* instead of width */
+            flex-basis: 60%;
+            max-width: 60%;
+            padding: 5px;
+            box-sizing: border-box;
+        }
+
+        #mybottom {
+            /* instead of width */
+            flex-basis: 100%;
+            max-width: 100%;
+            padding: 5px;
+            box-sizing: border-box;
+            background-color: orange;
+
+        }
+
+        /* Control which screen size uses which rules */
+
+        @media (max-width:768px) {
+            #myleft {
+                flex-basis: 100%;
+                max-width: 100%;
+            }
+            #myright {
+                flex-basis: 100%;
+                max-width: 100%;
+            }
+            #mymain {
+                flex-basis: 100%;
+                max-width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <article id="myparent">
+        <aside id="myleft">
+            <h3>Left</h3>
+        </aside>
+        <section id="mymain">
+            <h1>Main column</h1>
+            <p>Stuff</p>
+            <p>Stuff 2</p>
+        </section>
+        <aside id="myright">
+            <h3>Right</h3>
+        </aside>
+        <aside id="mybottom">
+            <h3>Bottom</h3>
+        </aside>
+    </article>
+</body>
+
+</html>

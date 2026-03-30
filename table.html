@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>3 Columns with Table Display</title>
+        <style>
+            #myparent {
+                display:table;
+                width:90%; /* 800px */
+                margin-left:auto;
+                margin-right:auto;
+                background-color:yellow;
+            }
+            #myleft {
+                display:table-cell;
+                width:25%; /* 200px */
+                background-color:pink;
+                padding:5px;
+                box-sizing:border-box;
+            }
+            #myright {
+                display:table-cell;
+                width:20%; /* 150px */
+                background-color:gray;
+                padding:5px;
+                box-sizing:border-box;
+            }
+            #mymain {
+                display:table-cell;
+                width:55%;
+                padding:5px;
+                box-sizing:border-box;
+            }
+        </style>
+    </head>
+    <body>
+        <article id="myparent">
+            <aside id="myleft">
+                <h3>Left</h3>
+            </aside>
+            <section id="mymain">
+                <h1>Main column</h1>
+                <p>Stuff</p>
+                <p>Stuff 2</p>
+            </section>
+            <aside id="myright">
+                <h3>Right</h3>
+            </aside>
+        </article>
+    </body>
+</html>

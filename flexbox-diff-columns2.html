@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Flexible boxes layout example: 3 columns with different widths</title>
+        <style>
+            /* using flex box the parent is the container and must have display:flex */
+            .flexcontainer {
+                display: flex;
+                /* which direction to layout items/children ? 
+                   set to row if child items are the columns
+                */
+                flex-direction: row;
+                /* to make items wrap into multiple rows */
+                flex-wrap: wrap;
+            }
+            /* children items needs rules if each needs diff widths */
+            .myleft {
+                /* items in a flexbox use 2 css properties to control their width */
+                flex-basis:20%;
+                max-width:20%;
+                box-sizing:border-box;
+                padding-right:10px;
+                order:3;
+            }
+            .mymiddle {
+                flex-basis:50%;
+                max-width:50%;
+                box-sizing:border-box;
+                order:1;
+            }
+            .myright {
+                flex-basis:30%;
+                max-width:30%;
+                padding-left:10px;
+                box-sizing:border-box;
+                order:2;
+            }
+            header {
+                flex-basis:100%;
+                max-width:100%;
+                box-sizing:border-box;
+                background-color:yellow;
+            }
+            footer {
+                flex-basis:100%;
+                max-width:100%;
+                box-sizing:border-box;
+                background-color:pink;
+            }
+            .col2 {
+                flex-basis:50%;
+                max-width:50%;
+                padding:5px;
+                box-sizing:border-box;
+                background-color:purple;
+                color:white;
+            }
+        </style>
+    </head>
+    <body>
+        <section class="flexcontainer">
+            <header>
+                <p>I am the header!</p>
+                <nav>
+                    <!-- holds my menu of links -->
+                </nav>
+            </header>
+            <article class="myleft">
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur imperdiet pretium mattis. Maecenas nec sodales turpis. Suspendisse augue risus, tincidunt eu ligula quis, condimentum malesuada nisi. Suspendisse ac euismod metus, ut finibus quam. Sed volutpat felis at magna malesuada rhoncus. In id tellus ullamcorper, varius neque id, ornare ligula. Vestibulum ut nulla egestas erat lacinia tincidunt ac suscipit dolor. Fusce dignissim eros ac felis tincidunt mollis. Integer nec auctor enim.</p>
+            </article>
+            <article class="mymiddle">
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur imperdiet pretium mattis. Maecenas nec sodales turpis. Suspendisse augue risus, tincidunt eu ligula quis, condimentum malesuada nisi. Suspendisse ac euismod metus, ut finibus quam. Sed volutpat felis at magna malesuada rhoncus. In id tellus ullamcorper, varius neque id, ornare ligula. Vestibulum ut nulla egestas erat lacinia tincidunt ac suscipit dolor. Fusce dignissim eros ac felis tincidunt mollis. Integer nec auctor enim.</p>
+                
+            </article>
+            <aside class="myright">
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur imperdiet pretium mattis. Maecenas nec sodales turpis. Suspendisse augue risus, tincidunt eu ligula quis, condimentum malesuada nisi. Suspendisse ac euismod metus, ut finibus quam. Sed volutpat felis at magna malesuada rhoncus. In id tellus ullamcorper, varius neque id, ornare ligula. Vestibulum ut nulla egestas erat lacinia tincidunt ac suscipit dolor. Fusce dignissim eros ac felis tincidunt mollis. Integer nec auctor enim.</p>
+                <figure>
+                    <img src="" alt="">
+                    <figcaption></figcaption>
+                </figure>
+            </aside>
+            <footer>
+                <p>I am the footer!</p>
+            </footer>
+            <div class="col2">
+                <p>I am a two column thing</p>
+            </div>
+            <div class="col2">
+                <p>I am a two column thing</p>
+            </div>
+        </section>
+    </body>
+</html>

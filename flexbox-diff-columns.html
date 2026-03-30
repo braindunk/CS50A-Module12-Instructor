@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Flexible boxes layout example: 3 columns with different widths</title>
+        <style>
+            /* using flex box the parent is the container and must have display:flex */
+            .flexcontainer {
+                display: flex;
+                /* which direction to layout items/children ? 
+                   set to row if child items are the columns
+                */
+                flex-direction: row;
+            }
+            
+            /* children items needs rules if each needs diff widths */
+            .myleft {
+                /* items in a flexbox use 2 css properties to control their width */
+                flex-basis:20%;
+                max-width:20%;
+                padding-right:10px;
+            }
+            .mymiddle {
+                flex-basis:50%;
+                max-width:50%;
+            }
+            .myright {
+                flex-basis:30%;
+                max-width:30%;
+                padding-left:10px;
+            }
+        </style>
+    </head>
+    <body>
+        <section class="flexcontainer">
+            <article class="myleft">
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur imperdiet pretium mattis. Maecenas nec sodales turpis. Suspendisse augue risus, tincidunt eu ligula quis, condimentum malesuada nisi. Suspendisse ac euismod metus, ut finibus quam. Sed volutpat felis at magna malesuada rhoncus. In id tellus ullamcorper, varius neque id, ornare ligula. Vestibulum ut nulla egestas erat lacinia tincidunt ac suscipit dolor. Fusce dignissim eros ac felis tincidunt mollis. Integer nec auctor enim.</p>
+            </article>
+            <article class="mymiddle">
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur imperdiet pretium mattis. Maecenas nec sodales turpis. Suspendisse augue risus, tincidunt eu ligula quis, condimentum malesuada nisi. Suspendisse ac euismod metus, ut finibus quam. Sed volutpat felis at magna malesuada rhoncus. In id tellus ullamcorper, varius neque id, ornare ligula. Vestibulum ut nulla egestas erat lacinia tincidunt ac suscipit dolor. Fusce dignissim eros ac felis tincidunt mollis. Integer nec auctor enim.</p>
+                
+            </article>
+            <article class="myright">
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur imperdiet pretium mattis. Maecenas nec sodales turpis. Suspendisse augue risus, tincidunt eu ligula quis, condimentum malesuada nisi. Suspendisse ac euismod metus, ut finibus quam. Sed volutpat felis at magna malesuada rhoncus. In id tellus ullamcorper, varius neque id, ornare ligula. Vestibulum ut nulla egestas erat lacinia tincidunt ac suscipit dolor. Fusce dignissim eros ac felis tincidunt mollis. Integer nec auctor enim.</p>
+                
+            </article>
+        </section>
+    </body>
+</html>

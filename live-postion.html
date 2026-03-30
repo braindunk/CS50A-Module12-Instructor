@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Live CSS Position Example</title>
+    <style>
+      .main-element {
+        position: absolute;
+        left: 10px;
+        bottom: 10px;
+        background-color: yellow;
+        padding: 10px;
+      }
+      .parent-element {
+        position: relative;
+      }
+      .sibling-element2 {
+        position: fixed;
+        bottom: 0;
+        right: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="parent-element">
+        <div class="sibling-element">
+            I'm the other sibling element.
+        </div>
+        
+        <div class="main-element">
+            All eyes on me. I am the main element.
+        </div>
+        
+        <div class="sibling-element2">
+            I'm the other sibling element.
+        </div>
+    </div>
+  </body>
+</html>

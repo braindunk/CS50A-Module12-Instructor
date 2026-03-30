@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <title>Live Flexible Box Example</title>
+  <style>
+    #myparent {
+      display: flex;
+      flex-direction: row;
+      /* default is row, so we can omit it if children are columns */
+      flex-wrap: wrap;
+      /* setting flex-wrap to wrap means children can stack if width > 100% */
+      width:90%;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    
+    h1, .myheader, .myfooter {
+      flex-basis: 100%; 
+      /* flex-basis is used instead of width on flexbox children */
+      max-width: 100%;
+    }
+
+    #myleft, #myleft2 {
+      flex-basis: 30%;
+      max-width: 30%;
+      background-color: pink;
+      padding: 0 10px;
+      box-sizing: border-box;
+    }
+
+    #mymain, #mymain2 {
+      flex-basis: 50%;
+      max-width: 50%;
+      background-color: yellow;
+      padding: 0 10px;
+      box-sizing: border-box;
+      column-count: 2;
+    }
+
+    #myright, #myright2 {
+      flex-basis: 20%;
+      max-width: 20%;
+      background-color: pink;
+      padding: 0 10px;
+      box-sizing: border-box;
+    }
+
+    #myleft2, #myright2 {
+      flex-basis: 25%;
+      max-width: 25%;
+      background-color: green;
+    }
+
+    nav {
+      display:flex;
+      justify-content: space-around;
+    }
+  </style>
+</head>
+
+<body>
+  
+  <main id="myparent">
+    <h1>Flexbox Example</h1>
+    <header class="myheader">
+      <h2>My Header</h2>
+      <nav>
+        <a href="#">Link 1</a>
+        <a href="#">Link 2</a>
+        <a href="#">Link 3</a>
+        <a href="#">Link 4</a>
+        <a href="#">Link 5</a>
+      </nav>
+    </header>
+    <article id="myleft">
+      <h2>Left</h2>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean condimentum quam ex. Mauris vehicula nunc justo, ut rhoncus lacus tempus eu. Vestibulum sed tellus dignissim, faucibus enim sed, tempor velit. Duis posuere turpis ligula, eu eleifend urna varius non. Cras pretium urna in purus pretium, non accumsan elit ultrices. Aenean mattis ornare risus. Nulla odio justo, tempor id dui nec, viverra tempor arcu. Morbi dui risus, consequat eget blandit at, sollicitudin et dui. Proin ut nibh vitae turpis egestas vestibulum ac vel turpis. Nam placerat orci mauris, vel condimentum sem feugiat a. Integer condimentum aliquet sapien et semper. Nulla egestas ligula nulla, in fringilla est facilisis vel. Etiam ex lectus, lacinia a cursus id, imperdiet feugiat urna. Aenean ullamcorper aliquet neque ut dapibus.</p>
+    </article>
+    <article id="mymain">
+      <h2>Middle</h2>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean condimentum quam ex. Mauris vehicula nunc justo, ut rhoncus lacus tempus eu. Vestibulum sed tellus dignissim, faucibus enim sed, tempor velit. Duis posuere turpis ligula, eu eleifend urna varius non. Cras pretium urna in purus pretium, non accumsan elit ultrices.</p>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean condimentum quam ex. Mauris vehicula nunc justo, ut rhoncus lacus tempus eu. Vestibulum sed tellus dignissim, faucibus enim sed, tempor velit. Duis posuere turpis ligula, eu eleifend urna varius non. Cras pretium urna in purus pretium, non accumsan elit ultrices.</p>
+    </article>
+    <article id="myright">
+      <h2>Right</h2>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean condimentum quam ex. Mauris vehicula nunc justo, ut rhoncus lacus tempus eu. Vestibulum sed tellus dignissim, faucibus enim sed, tempor velit. </p>
+    </article>
+    <article id="myleft2">
+      <h2>Left</h2>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean condimentum quam ex. Mauris vehicula nunc justo, ut rhoncus lacus tempus eu. Vestibulum sed tellus dignissim, faucibus enim sed, tempor velit. Duis posuere turpis ligula, eu eleifend urna varius non. Cras pretium urna in purus pretium, non accumsan elit ultrices. Aenean mattis ornare risus. Nulla odio justo, tempor id dui nec, viverra tempor arcu. Morbi dui risus, consequat eget blandit at, sollicitudin et dui. Proin ut nibh vitae turpis egestas vestibulum ac vel turpis. Nam placerat orci mauris, vel condimentum sem feugiat a. Integer condimentum aliquet sapien et semper. Nulla egestas ligula nulla, in fringilla est facilisis vel. Etiam ex lectus, lacinia a cursus id, imperdiet feugiat urna. Aenean ullamcorper aliquet neque ut dapibus.</p>
+    </article>
+    <article id="mymain2">
+      <h2>Middle</h2>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean condimentum quam ex. Mauris vehicula nunc justo, ut rhoncus lacus tempus eu. Vestibulum sed tellus dignissim, faucibus enim sed, tempor velit. Duis posuere turpis ligula, eu eleifend urna varius non. Cras pretium urna in purus pretium, non accumsan elit ultrices.</p>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean condimentum quam ex. Mauris vehicula nunc justo, ut rhoncus lacus tempus eu. Vestibulum sed tellus dignissim, faucibus enim sed, tempor velit. Duis posuere turpis ligula, eu eleifend urna varius non. Cras pretium urna in purus pretium, non accumsan elit ultrices.</p>
+    </article>
+    <article id="myright2">
+      <h2>Right</h2>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean condimentum quam ex. Mauris vehicula nunc justo, ut rhoncus lacus tempus eu. Vestibulum sed tellus dignissim, faucibus enim sed, tempor velit. </p>
+    </article>
+    <footer class="myfooter">
+      <h2>My Footer</h2>
+    </footer>
+  </main>
+</body>
+
+</html>

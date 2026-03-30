@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>3 Columns with Inline-Block Display</title>
+    <style>
+        #myparent {
+            width:90%; /* 800px */
+            margin-left:auto;
+            margin-right:auto;
+            background-color:yellow;
+            overflow:hidden;
+        }
+        .columns {
+            display:inline-block;
+            vertical-align:top;
+            margin-right:-4px;
+            padding-bottom:29000px;
+            margin-bottom:-29000px;
+        }
+        #myleft {
+            width:25%; /* 200px */
+            background-color:pink;
+        }
+        #myright {
+            width:20%; /* 150px */
+            background-color:gray;
+        }
+        #mymain {
+            width:55%;
+        }
+        /* rules to work with position to stack two elements on top of each other */
+        .frame {
+          position:relative; /* parent set relative so child absolute pos to parent */
+        }
+        .frame img {
+          max-width:100%;
+          height:auto;
+        }
+        .frame div {
+          position:absolute;
+          bottom:0px;
+          right:0px;
+          width:100%;
+          text-align: center;
+          line-height: 200%;
+          color: white;
+          font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+  <article id="myparent">
+    <aside class="columns" id="myleft">
+      <h3>Left</h3>
+      <p>Stuff</p>
+      <p>Stuff 2</p>
+      <p>Stuff</p>
+      <p>Stuff 2</p>
+      <p>Stuff</p>
+      <p>Stuff 2</p>
+      <p>Stuff</p>
+      <p>Stuff 2</p>r
+    </aside>
+    <section class="columns" id="mymain">
+      <h1>Main column</h1>
+      <p>Stuff</p>
+      <p>Stuff 2</p>
+    </section>
+    <aside class="columns" id="myright">
+      <h3>Right</h3>
+      <!-- example using relative parent position and child absolute position -->
+      <div class="frame">
+        <img src="cat.jpg" alt="cat">
+        <div>Overlay Text</div>
+      </div>
+    </aside>
+  </article>
+</body>
+</html>

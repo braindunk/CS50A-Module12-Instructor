@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <title>Live CSS Grid Example</title>
+  <style>
+    #myparent {
+      display: grid;
+      grid-template:
+        'header header header header right  right'
+        'menu   main   main   main   right  right'
+        'menu   footer footer footer footer footer';
+      grid-gap: 10px;
+    }
+    #myheader {
+      grid-area: header;
+      background-color: pink;
+      padding: 5px;
+    }
+    #myleft {
+      grid-area: menu;
+      background-color: yellow;
+      padding: 5px;
+    }
+    #mymain {
+      grid-area: main;
+      background-color: orange;
+      padding: 5px;
+    }
+    #myright {
+      grid-area: right;
+      background-color: yellow;
+      padding: 5px;
+    }
+    #myfooter {
+      grid-area: footer;
+      background-color: gray;
+      padding: 5px;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>CSS Grid Example</h1>
+  <main id="myparent">
+    <header id="myheader">
+      <h2>Header</h2>
+    </header>
+    <aside id="myleft">
+      <h2>Aside</h2>
+    </aside>
+    <article id="mymain">
+      <h2>Main Article</h2>
+    </article>
+    <aside id="myright">
+      <h2>Aside</h2>
+    </aside>
+    <footer id="myfooter">
+      <h2>Footer</h2>
+    </footer>
+    
+  </main>
+</body>
+
+</html>
